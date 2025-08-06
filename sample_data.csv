@@ -1,0 +1,9 @@
+location,num_bedrooms,area_sqft,amenities,property_age,property_price
+Bangalore,3,1600,"Parking,Gym",5,8500000
+Mumbai,2,1200,Pool,10,9500000
+Chennai,4,2000,"Parking,Pool,Gym",3,12000000
+Delhi,3,1800,Gym,8,11000000
+Hyderabad,2,1300,Parking,6,8800000
+Pune,3,1500,"Parking,Gym",7,9200000
+Kolkata,2,1100,Pool,12,7800000
+Ahmedabad,1,900,Parking,4,7000000
